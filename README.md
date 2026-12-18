@@ -1,6 +1,6 @@
 # 🔭 About Me
 
-I am a full-stack product engineer specializing in high-performance ecosystem architecture and UI-focused development. 
+I am a full-stack product engineer & CyberSecurity Specialist specializing in high-performance ecosystem architecture and UI-focused development 
 
 *  **Open to collaborating on** — Scalable SaaS architecture, high-fidelity UI engineering, and mobile-first platforms where exceptional user experience is non-negotiable.
 *  **Actively Contributing To** - https://github.com/morluto/rea
